@@ -68,7 +68,44 @@ footer{padding:1rem 0 1.5rem!important;color:rgba(255,248,236,.32)!important;fon
 .arrabbiata .card-name span{color:#ff7652}
 .arrabbiata .card-arrow{background:rgba(230,91,53,.2);border:1px solid rgba(230,91,53,.4)}
 </style>
-<style>.cards{display:flex!important;flex-direction:column!important;gap:2rem!important}.category-section{width:100%}.category-title{font:2rem 'Bebas Neue',sans-serif;letter-spacing:.12em;color:#f3bd75;margin:0 0 .85rem;padding:0 .15rem;display:flex;align-items:baseline;gap:.8rem}.category-title span{font:400 .78rem 'DM Sans',sans-serif;letter-spacing:0;color:rgba(255,248,236,.45)}.category-grid{display:grid;grid-template-columns:1fr;gap:.9rem}.dessert-section{padding-top:.25rem;border-top:1px solid rgba(255,248,236,.12)}.saffran .card-bg{background:linear-gradient(145deg,#b8892e,#79551b 48%,#38240d)}.saffran .card-overlay{background:linear-gradient(to top,rgba(24,14,3,.94),rgba(24,14,3,.16) 68%,transparent)}.saffran .pattern{background:radial-gradient(circle at 20% 30%,rgba(255,220,110,.3),transparent 50%),radial-gradient(circle at 80% 70%,rgba(210,150,35,.2),transparent 45%)}.saffran .card-origin{color:rgba(255,220,155,.95)}.saffran .origin-dot{background:#e8bd54}.saffran .card-name span{color:#f3c65e}.saffran .card-arrow{background:rgba(232,189,84,.2);border:1px solid rgba(232,189,84,.4)}@media(min-width:700px){.category-grid{grid-template-columns:repeat(2,minmax(0,1fr));gap:1rem}.category-title{font-size:2.25rem}}</style></head>
+<style>
+:root{color-scheme:dark}
+body{background:#101b18!important;color:#f5f0e5!important}
+body:before{content:"";position:fixed;inset:0;pointer-events:none;z-index:-1;background:radial-gradient(ellipse at 85% 5%,rgba(190,130,65,.16),transparent 38%),radial-gradient(ellipse at 5% 55%,rgba(72,119,91,.15),transparent 42%),#101b18}
+header{max-width:1180px!important;padding:clamp(2.4rem,7vw,5.5rem) 1.2rem 2rem!important}
+.logo{color:#d8b77a!important;background:rgba(216,183,122,.09)!important;border-color:rgba(216,183,122,.28)!important}
+.tagline{font:600 clamp(2.6rem,7vw,5.8rem)/.93 'DM Sans',sans-serif!important;letter-spacing:-.065em!important;max-width:850px!important}
+.tagline:after{content:"Recept värda att samlas kring."!important;color:rgba(245,240,229,.55)!important;font-size:clamp(.95rem,2vw,1.12rem)!important;margin-top:1.15rem!important}
+.cards{max-width:1180px!important;padding:0 1.2rem 3rem!important;gap:3.2rem!important}
+.category-section{width:100%;position:relative}
+.category-title{font:2rem 'Bebas Neue',sans-serif!important;letter-spacing:.16em!important;color:#e2c48e!important;margin:0 0 1.1rem!important;padding:0!important;display:flex;align-items:center;gap:.85rem}
+.category-title:before{content:"";width:4px;height:1.45rem;border-radius:4px;background:#c58c50}
+.category-title span{font:400 .78rem 'DM Sans',sans-serif!important;letter-spacing:0!important;color:rgba(245,240,229,.42)!important}
+.category-grid{display:grid;grid-template-columns:1fr!important;gap:1rem!important}
+.recipe-card{min-height:230px!important;border-radius:24px!important;border:1px solid rgba(255,255,255,.12)!important;padding:1.45rem!important;box-shadow:0 18px 45px rgba(0,0,0,.2)!important;transition:transform .25s ease,border-color .25s ease,box-shadow .25s ease!important}
+.recipe-card:hover{transform:translateY(-5px)!important;border-color:rgba(230,201,153,.35)!important;box-shadow:0 24px 55px rgba(0,0,0,.32)!important}
+.card-bg{transform:scale(1.01);transition:transform .6s ease}
+.recipe-card:hover .card-bg{transform:scale(1.07)}
+.card-overlay{background:linear-gradient(90deg,rgba(8,14,12,.9),rgba(8,14,12,.42) 65%,rgba(8,14,12,.1))!important}
+.card-content{max-width:min(78%,570px)!important}
+.card-origin{font-size:.68rem!important;letter-spacing:.16em!important;margin-bottom:.75rem!important}
+.card-name{font-size:clamp(2.8rem,8vw,4.7rem)!important;line-height:.9!important;letter-spacing:.035em!important}
+.card-desc{font-size:.88rem!important;line-height:1.55!important;color:rgba(255,250,240,.72)!important;max-width:470px!important;margin-top:.7rem!important}
+.char{font-size:8rem!important;right:.12em!important;color:rgba(255,255,255,.16)!important}
+.card-arrow{width:42px!important;height:42px!important;right:1.2rem!important;bottom:1.2rem!important;background:rgba(255,255,255,.1)!important;border:1px solid rgba(255,255,255,.26)!important;backdrop-filter:blur(8px)}
+.bakery-section{padding-top:2rem;border-top:1px solid rgba(255,255,255,.12)}
+.saffran .card-bg{background:linear-gradient(130deg,#b8892e,#79551b 48%,#38240d)!important}
+.saffran .card-overlay{background:linear-gradient(90deg,rgba(31,20,7,.9),rgba(31,20,7,.4) 68%,rgba(31,20,7,.12))!important}
+.saffran .pattern{background:radial-gradient(circle at 75% 30%,rgba(255,220,110,.25),transparent 45%)!important}
+footer{color:rgba(245,240,229,.35)!important;padding:1rem 0 2rem!important}
+#pinModal{background:rgba(4,9,7,.82)!important}
+.pin-box{background:#17231f!important;border-color:rgba(255,255,255,.15)!important;color:#f5f0e5}
+#pinInput{background:#101b18!important;color:white}
+#pinButton{background:#b4773e!important}
+@media(min-width:700px){header{padding:5rem 1.5rem 2.7rem!important}.cards{padding:0 1.5rem 4rem!important}.category-grid{grid-template-columns:repeat(2,minmax(0,1fr))!important;gap:1.1rem!important}.recipe-card{min-height:285px!important;padding:1.7rem!important}.card-name{font-size:clamp(3rem,4vw,4.5rem)!important}.card-desc{font-size:.9rem!important}.char{font-size:9rem!important}}
+@media(max-width:420px){.recipe-card{min-height:205px!important;padding:1.2rem!important}.card-content{max-width:85%!important}.card-desc{font-size:.78rem!important}.char{font-size:6.5rem!important}}
+@media(prefers-reduced-motion:reduce){.recipe-card,.card-bg{transition:none!important}}
+</style></head>
 <body>
 <header><div class="logo">LEGENDARISKA RECEPT</div><div class="tagline">Mat som blir<br>legendarisk.</div></header>
 <main class="cards"><section class="category-section"><h2 class="category-title">MAT <span>Smaker från hela världen</span></h2><div class="category-grid"><a class="recipe-card kimchi protected" href="kimchi-kalkylator.html"><div class="card-bg"></div><div class="pattern"></div><div class="card-overlay"></div><div class="char">김치</div><div class="card-content"><div class="card-origin"><span class="origin-dot"></span>Korea</div><div class="card-name">KIM<span>CHI</span></div><div class="card-desc">Koreansk fermenterad kål med sting. Räkna ingredienser, följ processen och håll koll på fermenteringen.</div></div><div class="card-arrow">→</div></a>
@@ -76,7 +113,7 @@ footer{padding:1rem 0 1.5rem!important;color:rgba(255,248,236,.32)!important;fon
 
 <a class="recipe-card guacamole" href="guacamole-kalkylator.html"><div class="card-bg"></div><div class="pattern"></div><div class="card-overlay"></div><div class="char">🥑</div><div class="card-content"><div class="card-origin"><span class="origin-dot"></span>Mexiko</div><div class="card-name">GUACA<span>MOLE</span></div><div class="card-desc">Krämig avokado, lime, koriander och lagom sting. Anpassa receptet efter hur mycket du vill göra.</div></div><div class="card-arrow">→</div></a>
 
-<a class="recipe-card arrabbiata" href="arrabbiata.html"><div class="card-bg"></div><div class="pattern"></div><div class="card-overlay"></div><div class="char">🍝</div><div class="card-content"><div class="card-origin"><span class="origin-dot"></span>Rom · Italien</div><div class="card-name">SPAGHETTI <span>ARRABBIATA</span></div><div class="card-desc">Den arga romerska klassikern med tomat, vitlök, chili och pecorino romano.</div></div><div class="card-arrow">→</div></a></div></section><section class="category-section dessert-section"><h2 class="category-title">DESSERT <span>Bakat, sött och gott</span></h2><div class="category-grid"><a class="recipe-card saffran" href="saffransbullar.html"><div class="card-bg"></div><div class="pattern"></div><div class="card-overlay"></div><div class="char">🌼</div><div class="card-content"><div class="card-origin"><span class="origin-dot"></span>Sverige · Bakverk</div><div class="card-name">SAFFRANS<span>BULLAR</span></div><div class="card-desc">Saftiga saffransbullar fyllda med vaniljkräm, penslade med smör och doppade i socker.</div></div><div class="card-arrow">→</div></a></div></section></main>
+<a class="recipe-card arrabbiata" href="arrabbiata.html"><div class="card-bg"></div><div class="pattern"></div><div class="card-overlay"></div><div class="char">🍝</div><div class="card-content"><div class="card-origin"><span class="origin-dot"></span>Rom · Italien</div><div class="card-name">SPAGHETTI <span>ARRABBIATA</span></div><div class="card-desc">Den arga romerska klassikern med tomat, vitlök, chili och pecorino romano.</div></div><div class="card-arrow">→</div></a></div></section><section class="category-section bakery-section"><h2 class="category-title">BAKVERK <span>Bullat, bakat och sött</span></h2><div class="category-grid"><a class="recipe-card saffran" href="saffransbullar.html"><div class="card-bg"></div><div class="pattern"></div><div class="card-overlay"></div><div class="char">🌼</div><div class="card-content"><div class="card-origin"><span class="origin-dot"></span>Sverige · Bakverk</div><div class="card-name">SAFFRANS<span>BULLAR</span></div><div class="card-desc">Saftiga saffransbullar fyllda med vaniljkräm, penslade med smör och doppade i socker.</div></div><div class="card-arrow">→</div></a></div></section></main>
 <footer>Fler recept kommer</footer>
 <div id="pinModal"><div class="pin-box"><div class="pin-lock">🔒</div><div class="pin-title">SKYDDAT RECEPT</div><div class="pin-text">Ange PIN-koden för att öppna receptet</div><input id="pinInput" type="password" inputmode="numeric" maxlength="4" autocomplete="off" placeholder="••••"><button id="pinButton" type="button">ÖPPNA</button><button id="pinCancel" type="button">Avbryt</button><div id="pinError"></div></div></div>
 <script>
