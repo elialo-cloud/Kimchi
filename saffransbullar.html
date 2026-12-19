@@ -1,0 +1,125 @@
+<!DOCTYPE html>
+<html lang="sv">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+<meta name="theme-color" content="#a77a22">
+<title>Saftiga saffransbullar med vaniljkräm – Legendariska Recept</title>
+<link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=DM+Sans:wght@300;400;500;600&display=swap" rel="stylesheet">
+<style>
+:root{--bg:#fff9ed;--surface:#fff;--border:#eee0c2;--gold:#a77a22;--gold2:#745016;--pale:#fff4d9;--ink:#392d1b;--muted:#93836a}
+*{box-sizing:border-box;margin:0;padding:0}
+body{font-family:'DM Sans',sans-serif;background:var(--bg);color:var(--ink);min-height:100vh}
+.hero{position:relative;overflow:hidden;text-align:center;padding:3rem 1.2rem 2rem;background:linear-gradient(145deg,#b8892e,#79551b);color:#fff}
+.hero:after{content:'✦';position:absolute;font-size:15rem;right:-1rem;top:-2rem;opacity:.1}
+.back{position:absolute;top:1rem;left:1rem;color:#fff;text-decoration:none;background:#ffffff22;padding:.45rem .8rem;border-radius:9px;font-size:.8rem}
+.emoji{font-size:2.5rem;display:block;margin-bottom:.3rem}
+h1{font:clamp(2.8rem,11vw,5rem)/.95 'Bebas Neue',sans-serif;letter-spacing:.06em;position:relative;z-index:1}
+h1 span{display:block;font-size:.48em;letter-spacing:.17em;color:#ffffffc9;margin-top:.35rem}
+.subtitle{font-size:.84rem;color:#ffffffc9;margin-top:.8rem}
+.container{max-width:680px;margin:auto;padding:1.2rem 1rem 3rem}
+.stats{display:grid;grid-template-columns:repeat(3,1fr);gap:.6rem;margin-bottom:1.1rem}
+.stat{background:#fff;border:1px solid var(--border);border-radius:13px;padding:.8rem .45rem;text-align:center}
+.stat strong{display:block;font:1.5rem 'Bebas Neue',sans-serif;color:var(--gold)}
+.stat span{font-size:.67rem;color:var(--muted)}
+.card{background:var(--surface);border:1px solid var(--border);border-radius:17px;padding:1.1rem 1.2rem;margin-bottom:1rem;box-shadow:0 3px 14px #684a1a0a}
+.section{font:1rem 'Bebas Neue',sans-serif;letter-spacing:.17em;color:var(--gold);margin:1.2rem 0 .55rem;display:flex;align-items:center;gap:.6rem}
+.section:after{content:'';height:1px;background:var(--border);flex:1}
+.servings{display:flex;align-items:center;justify-content:space-between;gap:1rem}
+.servings strong{font:2.7rem 'Bebas Neue',sans-serif;color:var(--gold)}
+.controls{display:flex;align-items:center;gap:.5rem}
+.controls button{width:38px;height:38px;border:1px solid var(--border);border-radius:10px;background:var(--pale);color:var(--gold);font-size:1.25rem;cursor:pointer}
+.controls input{width:65px;text-align:center;border:1px solid var(--border);border-radius:9px;padding:.55rem .2rem;font:1rem 'DM Sans',sans-serif;color:var(--ink)}
+.hint{font-size:.72rem;color:var(--muted);margin-top:.55rem;line-height:1.5}
+.ingredient{display:flex;justify-content:space-between;gap:1rem;padding:.68rem 0;border-bottom:1px solid #f2eadb;font-size:.88rem}
+.ingredient:last-child{border:0}
+.ingredient b{color:var(--gold);white-space:nowrap;font-weight:600;text-align:right}
+.note{background:#fff7e7;border-left:3px solid #d5a448;border-radius:0 10px 10px 0;padding:.8rem .95rem;margin-top:.8rem;font-size:.8rem;line-height:1.6;color:#745b2e}
+.steps{counter-reset:step;list-style:none}
+.steps li{counter-increment:step;position:relative;padding:.15rem 0 1rem 2.5rem;line-height:1.65;font-size:.88rem}
+.steps li:before{content:counter(step);position:absolute;left:0;top:0;background:var(--gold);color:white;width:1.75rem;height:1.75rem;border-radius:50%;display:grid;place-items:center;font:1rem 'Bebas Neue',sans-serif}
+.actions{display:flex;gap:.6rem;margin-top:1rem}
+.actions button{flex:1;padding:.8rem;border-radius:11px;border:1px solid var(--gold);background:var(--gold);color:#fff;font:1rem 'Bebas Neue',sans-serif;letter-spacing:.1em;cursor:pointer}
+.actions button.secondary{background:transparent;color:var(--gold)}
+footer{text-align:center;color:#b3a184;font-size:.68rem;padding:1rem}
+@media(min-width:560px){.container{padding-top:1.6rem}.card{padding:1.35rem 1.5rem}}
+@media print{body{background:#fff}.hero{padding:1rem}.back,.controls,.actions{display:none!important}.container{padding:1rem}.card{break-inside:avoid;box-shadow:none}}
+</style>
+</head>
+<body>
+<header class="hero">
+<a class="back" href="index.html">← Alla recept</a>
+<span class="emoji">🌼</span>
+<h1>SAFTIGA <span>SAFFRANSBULLAR MED VANILJKRÄM</span></h1>
+<p class="subtitle">Mjuka saffransbullar fyllda med vaniljkräm · penslade med smör och doppade i socker</p>
+</header>
+<main class="container">
+<div class="stats">
+<div class="stat"><strong>Ca 20 st</strong><span>Grundrecept</span></div>
+<div class="stat"><strong>45 min</strong><span>Första jäsningen</span></div>
+<div class="stat"><strong>9–11 min</strong><span>Gräddning · 225 °C</span></div>
+</div>
+<div class="section">Antal bullar</div>
+<section class="card">
+<div class="servings"><div><strong id="servingLabel">20</strong><div class="hint">bullar</div></div>
+<div class="controls"><button type="button" id="minus" aria-label="Minska antal bullar">−</button><input id="servings" type="number" min="1" max="100" value="20" aria-label="Antal bullar"><button type="button" id="plus" aria-label="Öka antal bullar">+</button></div></div>
+<p class="hint">Ingredienserna skalas automatiskt från Zeinas grundrecept på cirka 20 bullar. Mjölet anges som ett spann – tillsätt lite i taget och gå på degens konsistens.</p>
+</section>
+<div class="section">Ingredienser · degen</div>
+<section class="card">
+<div class="ingredient"><span>🥛 Mjölk</span><b data-base="4" data-unit="dl">4 dl</b></div>
+<div class="ingredient"><span>🌼 Saffran</span><b data-base="4" data-unit="påsar (2 g totalt)">4 påsar (2 g totalt)</b></div>
+<div class="ingredient"><span>🧈 Färsk jäst</span><b data-base="50" data-unit="g">50 g</b></div>
+<div class="ingredient"><span>🧂 Salt</span><b data-base="0.5" data-unit="tsk">½ tsk</b></div>
+<div class="ingredient"><span>🍚 Strösocker</span><b data-base="2" data-unit="dl">2 dl</b></div>
+<div class="ingredient"><span>🥣 Kesella 10 % / kvarg</span><b data-base="250" data-unit="g">250 g</b></div>
+<div class="ingredient"><span>🧈 Smör, rumsvarmt</span><b data-base="150" data-unit="g">150 g</b></div>
+<div class="ingredient"><span>🌾 Vetemjöl</span><b data-base="14" data-unit="–15 dl">14–15 dl</b></div>
+<div class="note"><b>Alternativ:</b> Kesella kan ersättas med kvarg med 7–10 % fetthalt. Zeina anger även 50 g extra smör som ersättning; minska då mjölmängden något. Halvera saffransmängden för mildare smak.</div>
+</section>
+<div class="section">Ingredienser · vaniljkräm</div>
+<section class="card">
+<div class="ingredient"><span>🥛 Mjölk (3 %)</span><b data-base="4" data-unit="dl">4 dl</b></div>
+<div class="ingredient"><span>🍮 Snabbvispat marsanpulver</span><b data-base="10" data-unit="msk">10 msk</b></div>
+<p class="hint">Vispa ihop enligt anvisningarna och låt krämen stelna i kylskåpet innan du fyller bullarna.</p>
+</section>
+<div class="section">Ingredienser · pensling och topping</div>
+<section class="card">
+<div class="ingredient"><span>🥚 Ägg till pensling</span><b data-base="1" data-unit="st">1 st</b></div>
+<div class="ingredient"><span>🧈 Smör, smält</span><b data-base="15" data-unit="g">Ca 15 g</b></div>
+<div class="ingredient"><span>🍚 Strösocker att doppa i</span><b>Efter behov</b></div>
+</section>
+<div class="section">Gör så här</div>
+<section class="card">
+<ol class="steps">
+<li>Värm mjölk och saffran till cirka 37 °C. Lös upp jästen i degvätskan.</li>
+<li>Blanda ner salt, strösocker och kesella. Tillsätt det rumsvarma smöret och sedan vetemjölet lite i taget. Knåda degen väl tills den blir smidig.</li>
+<li>Täck bunken med plast och låt degen jäsa i cirka 45 minuter.</li>
+<li>Vispa ihop mjölk och snabbmarsanpulver till vaniljkrämen. Ställ i kylen så att den hinner stelna.</li>
+<li>Dela degen i cirka 20 bitar och forma till bollar. Täck dem med en kökshandduk så att de inte torkar.</li>
+<li>Mjöla bordet och kavla ut en degbit till en rektangulär platta. Skär remsor i ena delen så att plattan liknar en kam. Spritsa vaniljkräm längs kanten, rulla ihop från långsidan och forma till en blomliknande bulle.</li>
+<li>Lägg bullarna på en plåt med bakplåtspapper. Täck med kökshandduk och låt jäsa ytterligare cirka 30 minuter.</li>
+<li>Sätt ugnen på 225 °C, över- och undervärme. Pensla bullarna med uppvispat ägg och grädda i cirka 9–11 minuter, tills de är gyllene.</li>
+<li>Låt bullarna svalna på plåten. Pensla sedan med smält smör och doppa dem i strösocker.</li>
+</ol>
+<div class="note"><b>Frys-tips:</b> Frys gärna bullarna utan socker. Tina och värm dem och pensla/doppa i socker när de ska serveras.</div>
+</section>
+<div class="section">Källa</div>
+<section class="card">
+<p style="font-size:.86rem;line-height:1.7">Receptet är baserat på Zeinas Kitchen: <a href="https://zeinaskitchen.se/saftiga-saffransbullar/" target="_blank" rel="noopener" style="color:var(--gold)">Saftiga saffransbullar med vaniljkräm</a>.</p>
+<div class="actions"><button type="button" id="copy">KOPIERA RECEPT</button><button type="button" class="secondary" onclick="window.print()">SKRIV UT</button></div>
+</section>
+<footer>Legendariska Recept · Saffransbullar</footer>
+</main>
+<script>
+const input=document.getElementById('servings');
+function fmt(n){return Number.isInteger(n)?String(n):n.toLocaleString('sv-SE',{maximumFractionDigits:2});}
+function update(){const count=Math.max(1,Math.min(100,Number(input.value)||20));input.value=count;document.getElementById('servingLabel').textContent=count;document.querySelectorAll('[data-base]').forEach(el=>{const amount=Number(el.dataset.base)*count/20;let value;if(el.dataset.unit==='påsar (2 g totalt)')value=fmt(amount)+' '+el.dataset.unit;else if(el.dataset.unit==='–15 dl')value=fmt(amount)+'–'+fmt(amount*15/14)+' dl';else if(el.dataset.unit==='tsk'&&amount===0.5)value='½ tsk';else value=fmt(Math.round(amount*100)/100)+' '+el.dataset.unit;el.textContent=value;});}
+input.addEventListener('change',update);input.addEventListener('input',update);
+document.getElementById('minus').addEventListener('click',()=>{input.value=Math.max(1,(Number(input.value)||20)-1);update();});
+document.getElementById('plus').addEventListener('click',()=>{input.value=Math.min(100,(Number(input.value)||20)+1);update();});
+document.getElementById('copy').addEventListener('click',async()=>{const lines=['Saftiga saffransbullar med vaniljkräm',input.value+' bullar',''];document.querySelectorAll('.ingredient').forEach(row=>lines.push(row.innerText.replace('\n',' — ')));lines.push('','Gör så här:');document.querySelectorAll('.steps li').forEach((li,i)=>lines.push((i+1)+'. '+li.innerText));try{await navigator.clipboard.writeText(lines.join('\n'));document.getElementById('copy').textContent='KOPIERAT!';setTimeout(()=>document.getElementById('copy').textContent='KOPIERA RECEPT',1800);}catch{document.getElementById('copy').textContent='KOPIERING EJ TILLGÄNGLIG';}});
+update();
+</script>
+</body>
+</html>
