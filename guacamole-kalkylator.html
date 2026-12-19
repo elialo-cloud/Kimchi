@@ -720,7 +720,7 @@ footer{
     </div>
 
     <div class="ing-row">
-      <span class="ing-name">🧅 Vit lök</span>
+      <span class="ing-name">🧅 Lök</span>
       <span class="ing-val" id="i-vitlok">30–35 g</span>
     </div>
 
@@ -890,7 +890,7 @@ var ings = [
 
   {
     id:'i-vitlok',
-    name:'Vit lök',
+    name:'Lök',
     type:'range',
     baseMin:30,
     baseMax:35
@@ -1111,7 +1111,7 @@ var RECIPE_ITEMS = [
 
   {
     key:'vitlok',
-    name:'Vit lök',
+    name:'Lök',
     cat:'Frukt & Grönt',
     getAmt:function(r) {
       return fmtRange(30 * r,35 * r);
@@ -1626,7 +1626,7 @@ function exportRecipe() {
   );
 
   L.push(
-    '  🧅 Vit lök: ' +
+    '  🧅 Lök: ' +
     fmtRange(30 * r,35 * r)
   );
 
