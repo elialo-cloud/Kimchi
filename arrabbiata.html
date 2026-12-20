@@ -73,21 +73,22 @@ footer{text-align:center;color:#b49a90;font-size:.68rem;padding:1rem}
 <div class="ingredient"><span>🍝 Spaghetti (torr)</span><b data-base="250" data-unit="g">250 g</b></div>
 <div class="ingredient"><span>🍅 Hela skalade tomater på burk</span><b data-base="400" data-unit="g">400 g</b></div>
 <div class="ingredient"><span>🫒 Olivolja (extra virgin)</span><b data-base="40" data-unit="g">40 g</b></div>
-<div class="ingredient"><span>🧄 Vitlök, tunt skivad</span><b data-base="15" data-unit="g">15 g</b></div>
-<div class="ingredient"><span>🌶️ Chiliflakes (peperoncino)</span><b data-base="3" data-unit="g">3 g</b></div>
-<div class="ingredient"><span>🧂 Salt till såsen</span><b data-base="4" data-unit="g">4 g</b></div>
+<div class="ingredient"><span>🧄 Vitlök, tunt skivad</span><b data-base="8" data-unit="g">8 g</b></div>
+<div class="ingredient"><span>🌶️ Chiliflakes (peperoncino)</span><b data-base="2" data-unit="g">2 g</b></div>
+<div class="ingredient"><span>🧂 Salt till såsen</span><b data-base="2" data-unit="g">2 g</b></div>
 <div class="ingredient"><span>🌿 Färsk persilja, hackad</span><b data-base="10" data-unit="g">10 g</b></div>
-<div class="ingredient"><span>🧀 Pecorino romano till servering</span><b data-base="30" data-unit="g">30 g</b></div>
-<div class="note"><b>Chili efter smak:</b> 3 g ger tydlig hetta. Mildare: 2 g. Riktigt arg: 4–5 g. Alternativt 1–2 färska röda chili (peperoncino), hackade, i stället för flakes. Mängderna ovan är grundreceptet.</div>
+<div class="ingredient"><span>💧 Pastavatten till vändning</span><b data-base="50" data-unit="g">50 g</b></div>
+<div class="ingredient"><span>🧀 Pecorino romano till servering</span><b data-base="60" data-unit="g">60 g</b></div>
+<div class="note"><b>Chili:</b> 2 g chiliflakes är grundmängden. Justera efter hur stark chili du använder och hur mycket hetta du vill ha.</div>
 </section>
 <div class="section">Gör så här</div>
 <section class="card">
 <ol class="steps">
-<li>Sätt på pastavatten med rejält salt, cirka 10 g salt per liter. Koka spaghettin 1 minut kortare än paketet säger.</li>
-<li>Medan vattnet kokar: värm olivoljan på medel-låg värme i en stor stekpanna. Lägg i vitlök och chili tillsammans och fräs långsamt 2–3 minuter tills vitlöken är ljusgyllene i kanterna och doftar sött. Den får inte bli brun, då blir den bitter.</li>
-<li>Krossa tomaterna för hand ner i pannan (bättre textur än sleven). Salta. Låt puttra utan lock 15–20 minuter, rör om ibland, tills såsen tjocknat, den råa tomatsmaken är borta och oljan glänser på ytan.</li>
-<li>Spara pastavatten. För grundreceptet: spara 200 g. Lägg den avrunna pastan direkt i såsen med 100 g pastavatten och vänd runt kraftigt på hög värme i 1 minut tills såsen emulgerar och klibbar glansigt runt varje strå. Späd med mer pastavatten om det blir torrt.</li>
-<li>Ta av värmen, vänd ner persiljan. Servera direkt med rikligt med pecorino romano.</li>
+<li>Koka spaghettin i cirka 1,5 liter vatten med 15 g salt. Ta upp pastan 1 minut kortare än paketets koktid och spara pastavatten.</li>
+<li>Fräs vitlöken i olivoljan på medel-låg värme i 2–3 minuter. Lägg i chiliflakes de sista 30 sekunderna.</li>
+<li>Krossa tomaterna för hand direkt i pannan och salta med 2 g. Låt puttra utan lock tills såsen är tjock och oljan glänser. Det kan behövas längre än 20 minuter om tomaterna är vattniga.</li>
+<li>Lägg pastan direkt i såsen med 50 g pastavatten. Vänd kraftigt på hög värme i 1 minut. Tillsätt ytterligare 10–20 g pastavatten endast om det blir torrt.</li>
+<li>Vänd ner persiljan. Servera med 60 g pecorino romano ovanpå – blanda inte ner osten i pannan.</li>
 </ol>
 </section>
 <div class="section">Näring</div>
@@ -114,7 +115,7 @@ function update(){let count=Math.max(1,Math.min(20,Number(input.value)||2));inpu
 input.addEventListener('change',update);input.addEventListener('input',update);
 document.getElementById('minus').addEventListener('click',()=>{input.value=Math.max(1,(Number(input.value)||2)-1);update();});
 document.getElementById('plus').addEventListener('click',()=>{input.value=Math.min(20,(Number(input.value)||2)+1);update();});
-document.getElementById('copy').addEventListener('click',async()=>{const lines=['Spaghetti all’arrabbiata',input.value+' portioner',''];document.querySelectorAll('.ingredient').forEach(row=>lines.push(row.innerText.replace('\n',' — ')));lines.push('','Gör så här:','1. Koka spaghettin 1 minut kortare än paketet säger.','2. Fräs vitlök och chili långsamt i olivolja 2–3 minuter utan att vitlöken blir brun.','3. Krossa tomaterna för hand i pannan, salta och puttra utan lock 15–20 minuter.','4. Vänd pastan i såsen med pastavatten tills såsen emulgerar.','5. Vänd ner persilja och servera med pecorino romano.');try{await navigator.clipboard.writeText(lines.join('\n'));document.getElementById('copy').textContent='KOPIERAT!';setTimeout(()=>document.getElementById('copy').textContent='KOPIERA RECEPT',1800);}catch{document.getElementById('copy').textContent='KOPIERING EJ TILLGÄNGLIG';}});
+document.getElementById('copy').addEventListener('click',async()=>{const lines=['Spaghetti all’arrabbiata',input.value+' portioner',''];document.querySelectorAll('.ingredient').forEach(row=>lines.push(row.innerText.replace('\n',' — ')));lines.push('','Gör så här:','1. Koka spaghettin 1 minut kortare än paketet säger.','2. Fräs vitlök och chili långsamt i olivolja 2–3 minuter utan att vitlöken blir brun.','3. Krossa tomaterna för hand i pannan, salta och puttra utan lock 15–20 minuter.','4. Vänd pastan i såsen med 50 g pastavatten på hög värme i 1 minut. Tillsätt 10–20 g extra bara om det blir torrt.','5. Vänd ner persiljan och servera med pecorino romano ovanpå.');try{await navigator.clipboard.writeText(lines.join('\n'));document.getElementById('copy').textContent='KOPIERAT!';setTimeout(()=>document.getElementById('copy').textContent='KOPIERA RECEPT',1800);}catch{document.getElementById('copy').textContent='KOPIERING EJ TILLGÄNGLIG';}});
 update();
 </script>
 </body>
